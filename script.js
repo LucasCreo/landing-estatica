@@ -175,6 +175,6 @@ if (formContacto) {
       d.get('mensaje').trim() && `\n${d.get('mensaje').trim()}`,
     ].filter(Boolean).join('\n')
     const asunto = `${motivo} · Scuadra${d.get('empresa').trim() ? ` · ${d.get('empresa').trim()}` : ''}`
-    location.href = `mailto:info@grupolpa.com?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`
+    location.href = `mailto:info@scuadra.com.ar?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`
   })
 }
