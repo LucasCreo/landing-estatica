@@ -60,6 +60,7 @@
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
   <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
   <symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16M18 17V9M13 17V5M8 17v-3"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
 </svg>
 
@@ -284,6 +285,7 @@
       <button role="tab" aria-selected="false" aria-controls="m-evaluaciones" id="t-evaluaciones" tabindex="-1"><svg class="ic"><use href="#i-star"/></svg>Evaluaciones</button>
       <button role="tab" aria-selected="false" aria-controls="m-capacitaciones" id="t-capacitaciones" tabindex="-1"><svg class="ic"><use href="#i-grad"/></svg>Capacitaciones</button>
       <button role="tab" aria-selected="false" aria-controls="m-onboarding" id="t-onboarding" tabindex="-1"><svg class="ic"><use href="#i-rocket"/></svg>Onboarding</button>
+      <button role="tab" aria-selected="false" aria-controls="m-reportes" id="t-reportes" tabindex="-1"><svg class="ic"><use href="#i-chart"/></svg>Reportes</button>
     </div>
 
     <div class="modulo aparecer" role="tabpanel" id="m-legajos" aria-labelledby="t-legajos">
@@ -424,6 +426,18 @@
         </ul>
       </div>
       <figure class="navegador"><div class="navegador__barra"><i></i><i></i><i></i><span>Onboarding</span></div><div class="ui" data-escena role="img" aria-label="Onboarding de un ingreso: se completan sus pasos uno por uno hasta llegar al 100%"><div class="ui-lado"><b>Scuadra</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="act"></i></div><div class="ui-cuerpo"><div class="ui-tit"><div><h4>Onboarding</h4><small>3 ingresos en curso</small></div><span class="ui-btn">+ Asignar</span></div><div class="ui-dos"><div class="ui-caja"><h5 style="display:flex;justify-content:space-between">Lucía Fernández <span data-valores="0%,20%,40%,60%,80%,100%">0%</span></h5><small>Ingresa el 1/12 · Ventas</small><span class="barra" style="margin:.6em 0 .8em"><i data-anchos="0,.2,.4,.6,.8,1"></i></span><div class="ui-circuito"><div><span class="check" data-en="1"></span><span>Datos personales y bancarios</span></div><div><span class="check" data-en="2"></span><span>DNI y título</span></div><div><span class="check" data-en="3"></span><span>Firma del contrato</span></div><div><span class="check" data-en="4"></span><span>Curso de bienvenida</span></div><div><span class="check" data-en="5"></span><span>Reunión con su jefe</span></div></div></div><div class="ui-caja oc"><h5>Otros ingresos</h5><div class="ui-tabla"><div class="ui-fila" style="--cols:1.6fr 1.6fr"><span class="ui-persona"><i class="av" style="--c:#1d4ed8">TB</i>Tomás Benítez</span><span class="barra"><i style="--p:0.8"></i></span></div><div class="ui-fila" style="--cols:1.6fr 1.6fr"><span class="ui-persona"><i class="av" style="--c:#be123c">PA</i>Paula Acosta</span><span class="barra"><i style="--p:0.3"></i></span></div></div></div></div></div><div class="ui-aviso aparece" data-en="6">Onboarding completo</div></div></figure>
+    </div>
+    <div class="modulo" role="tabpanel" id="m-reportes" aria-labelledby="t-reportes" hidden>
+      <div class="modulo__texto">
+        <h3>Reportes con resumen de IA</h3>
+        <p>Elegís el período, a quién incluir (una persona, un área, una categoría o empleados sueltos) y qué módulos sumar. Scuadra junta los datos y la IA te dice qué está bien, qué mirar y qué hacer.</p>
+        <ul class="tildes">
+          <li><svg class="ic"><use href="#i-check"/></svg>Asistencia, licencias, evaluaciones, capacitaciones, firmas y solicitudes en un solo informe</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>En los grupales, un comparativo por empleado y los casos a mirar</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Historial de reportes emitidos y descarga en PDF</li>
+        </ul>
+      </div>
+      <figure class="navegador"><div class="navegador__barra"><i></i><i></i><i></i><span>Reportes › Ausentismo de Operaciones</span></div><div class="ui" data-escena role="img" aria-label="Reporte grupal: se calculan los totales del área y la IA resume qué mirar y qué hacer"><div class="ui-lado"><b>Scuadra</b><i></i><i></i><i class="act"></i><i></i><i></i><i></i><i></i><i></i></div><div class="ui-cuerpo"><div class="ui-tit"><div><h4>Ausentismo de Operaciones</h4><small>Área Operaciones · 12 empleados · noviembre</small></div><span class="ui-btn ui-btn--borde">Descargar PDF</span></div><div class="ui-kpis" style="--n:3"><div class="ui-caja ui-kpi"><span>Puntualidad</span><b data-valores="—,88%,91%,92%">—</b></div><div class="ui-caja ui-kpi"><span>Ausencias</span><b data-valores="—,1,3,3">—</b></div><div class="ui-caja ui-kpi oc-kpi"><span>Capacitaciones vencidas</span><b data-valores="—,1,2,2">—</b></div></div><div class="ui-dos"><div class="ui-caja aparece" data-en="2"><h5>Resumen con IA</h5><p style="margin:0;font-size:.85em;line-height:1.5;color:var(--tinta-2)">Buena puntualidad en general. Las ausencias se concentran en 2 de 12 personas y hay 2 capacitaciones vencidas.</p><div class="ui-circuito" style="margin-top:.8em;font-size:.85em"><div><span class="check" data-en="3"></span><span>Charla con Diego Molina por las ausencias</span></div><div><span class="check" data-en="4"></span><span>Nueva fecha para la capacitación vencida</span></div></div></div><div class="ui-caja oc"><h5>Para mirar</h5><div class="ui-tabla"><div class="ui-fila" style="--cols:1.6fr auto"><span class="ui-persona"><i class="av" style="--c:#7c3aed">DM</i>Diego Molina</span><span class="aparece" data-en="2"><span class="pill">2 faltas</span></span></div><div class="ui-fila" style="--cols:1.6fr auto"><span class="ui-persona"><i class="av" style="--c:#0f766e">AL</i>Ana López</span><span class="aparece" data-en="2"><span class="pill">4 tarde</span></span></div><div class="ui-fila" style="--cols:1.6fr auto"><span class="ui-persona"><i class="av" style="--c:#1d4ed8">JP</i>Juan Pérez</span><span class="aparece" data-en="3"><span class="pill pill--rojo">Capacitación vencida</span></span></div></div></div></div></div><div class="ui-aviso aparece" data-en="5">Reporte guardado en el historial</div></div></figure>
     </div>
     <div class="extras aparecer">
       <div class="extra"><svg class="ic"><use href="#i-sliders"/></svg><div><b>API e integraciones</b><span>Altas y cambios de legajos desde tu propio sistema.</span></div></div>
@@ -632,15 +646,14 @@
   <div class="contenedor pie__grilla">
     <div class="pie__marca">
       <a href="#" class="marca"><img src="logo.svg" alt="" width="46" height="28" /><span>Scuadra</span></a>
-      <p>Gestión de recursos humanos, de <b>Grupo LPA</b>.</p>
+      <p>Gestión de recursos humanos.</p>
     </div>
     <ul class="pie__contacto">
       <li><svg class="ic"><use href="#i-pin"/></svg>Congreso 2171 10º B · CP 1428 · CABA · Argentina</li>
       <li><svg class="ic"><use href="#i-tel"/></svg><a href="tel:+541152798000">+54 11 5279-8000</a></li>
       <li><svg class="ic"><use href="#i-mail"/></svg><a href="mailto:info@grupolpa.com">info@grupolpa.com</a></li>
     </ul>
-    <p class="pie__paises">Argentina · Colombia · Ecuador · Perú · Chile · Barbados</p>
-    <p class="pie__copy">© <span id="anio">2026</span> Grupo LPA. Todos los derechos reservados.</p>
+    <p class="pie__copy">© <span id="anio">2026</span> Scuadra. Todos los derechos reservados.</p>
   </div>
 </footer>
 
